@@ -1,0 +1,3 @@
+<ItemGroup>
+  <PackageReference Include="itext.bouncy-castle-adapter" Version="7.?" />
+</ItemGroup>
